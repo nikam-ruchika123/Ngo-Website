@@ -1,0 +1,141 @@
+ /* How NGOs Work Section Styles */
+.header {
+    background-image: url('images/about.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 60px 0; /* Adjust padding to your needs */
+}
+ #how-it-works {
+    padding-top:5rem;
+    padding-bottom:5rem;
+    background-color: #f8f9fa; /* light background */
+    margin-left: 90px;
+    margin-right: 90px;
+ }
+  #how-it-works .container-works{
+    margin-top: 0;
+  }
+  
+  #how-it-works h2 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+  }
+  
+  #how-it-works p {
+    font-size: 1.125rem;
+    margin-bottom: 2rem;
+  }
+  
+  #how-it-works .card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  #how-it-works .card-img-top {
+    border-radius: 10px;
+    height: 200px;
+    object-fit: cover;
+  }
+  #how-it-works .card-body1 {
+    padding: 1.5rem;
+    margin-left: 60px; 
+  }
+  #how-it-works .card-body2 {
+    padding: 1.5rem;
+    margin-right: 60px;
+  }
+ 
+  #how-it-works .card-body3 {
+    padding: 1.5rem;
+    margin-left: 60px;
+    
+  }
+  
+  #how-it-works .card-title {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #007bff;
+  }
+  #how-it-works .card-title:hover{
+    color: #547ca7 ;
+  }
+  #how-it-works .content1 img:hover{
+    box-shadow: 0 0 2px 1px black;
+  }
+  #how-it-works .content2 img:hover{
+    box-shadow: 0 0 2px 1px black;
+  }
+  #how-it-works .content3 img:hover{
+    box-shadow: 0 0 2px 1px black;
+  }
+  
+  #how-it-works .card-text {
+    font-size: 1rem;
+    color: #6c757d;
+  }
+  
+  #how-it-works .row .col-md-4 {
+    margin-bottom: 1.5rem;
+  }
+ 
+  @media (max-width: 768px) {
+    #how-it-works h2 {
+      font-size: 2rem;
+    }
+  
+    #how-it-works .card-body {
+      padding: 1rem;
+    }
+  
+    #how-it-works .card-title {
+      font-size: 1.25rem;
+    }
+  
+    #how-it-works .card-text {
+      font-size: 0.95rem;
+    }
+  }
+  #how-it-works .content1{
+    padding-bottom: 2rem;
+
+  }
+  #how-it-works .content1 img{
+    width: 400px;
+    height: 300px;
+  }
+  #how-it-works .content1 .col-md-6  .card-title{
+     text-align: center;
+  }
+  #how-it-works .content1 .col-md-6  .card-text{
+    text-align: center;
+ }
+ #how-it-works .content2{
+  text-align: center;
+ }
+
+ #how-it-works .content2 img{
+  width: 400px;
+  height: 300px;
+}
+#how-it-works .content3 img{
+  width: 400px;
+  height: 300px;
+}
+.contain-header{
+ width: 87%;
+    background:url(../images/about.jpg);
+    background-position: center;
+    background-size: cover;
+    min-height: 60vh;
+    background-color: #f8f9fa;
+}
+.contain-header{
+    margin-left: 90px;
+    margin-right: 85px;
+}
+.ngo-works-title{
+  padding-top: 30px;
+}
